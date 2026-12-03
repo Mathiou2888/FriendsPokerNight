@@ -1,0 +1,8 @@
+{
+  "name": "poker-night",
+  "version": "1.0.0",
+  "description": "Website for a casual in-person poker night",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" }
+}
